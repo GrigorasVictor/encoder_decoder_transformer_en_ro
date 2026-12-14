@@ -1,0 +1,36 @@
+# Virtual environments & IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Python caches & Jupyter checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+
+# Data & results folders (keep empty folder structure via .gitkeep only)
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Local outputs, checkpoints, weights, tokenizers & logs
+output/
+hf_export/
+local/EUbookshop_weights/
+kaggle/EUbookshop_weights/
+EUbookshop_weights/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+tokenizer_*.json
+local/tokenizer_*.json
+logs.txt
